@@ -105,10 +105,10 @@ Giờ tính từ lúc bắt đầu thực hành; trên lịch của slide (trang
 
 ## 1. Thông tin người nộp
 
-- Họ và tên: <!-- Điền -->
-- Mã học viên: <!-- Điền -->
-- Lớp: <!-- Điền -->
-- Sản phẩm AI: <!-- Điền: một câu, sản phẩm làm gì, cho ai -->
+- Họ và tên: Chu Văn Nhật
+- Mã học viên: 2A202603848
+- Lớp: H201
+- Sản phẩm AI: AI Tutor chấm nhanh bài nộp theo rubric, giúp học viên đại học và khóa học kỹ năng kiểm tra bài còn thiếu tiêu chí nào trước hạn nộp để tự sửa kịp thời.
 
 | Nhiệm vụ | File |
 |---|---|
